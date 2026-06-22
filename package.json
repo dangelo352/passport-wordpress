@@ -12,10 +12,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git://github.com/mjpearson/passport-wordpress.git"
+    "url": "https://github.com/mjpearson/passport-wordpress.git"
   },
   "bugs": {
-    "url": "http://github.com/mjpearson/passport-wordpress/issues"
+    "url": "https://github.com/mjpearson/passport-wordpress/issues"
   },  
   "licenses": [
     {
